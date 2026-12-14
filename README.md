@@ -1,25 +1,48 @@
 # kaho
 
-日本語の音声読み上げに使う、技術用語と識別子の読み辞書です。[JURI](https://github.com/g-Ratie/JURI/tree/c49ecdd92eb77191a162dbd42d9bc34b68151122) から辞書データだけを分離しました。
+日本語の音声読み上げに使う、技術用語と識別子の読み辞書です。YAML形式で配布しており、TTSエンジンや特定のアプリケーションを使わずに利用できます。
 
-| 辞書 | 層 | 項目数 | 用途 |
+| 辞書 | 層 | 項目数 | 内容 |
 | --- | --- | ---: | --- |
 | [technology](dictionaries/technology.yaml) | domain | 931 | 技術用語、サービス名、製品名 |
-| [code](dictionaries/code.yaml) | domain | 82 | 識別子を分割した後の略語や単語 |
-| [piper-plus](dictionaries/piper-plus.yaml) | standard | 512 | 英字を含む用語の標準読み |
+| [code](dictionaries/code.yaml) | domain | 82 | 識別子の略語や単語 |
+| [piper-plus](dictionaries/piper-plus.yaml) | standard | 512 | piper-plus由来の英字を含む用語 |
 
-項目数は辞書間の重複を含みます。JURI では domain が standard より優先されます。各 YAML の `entries` に表記（`surface`）と読み（`reading`）を収録しています。照合時は `case_sensitive` などの指定も保持してください。
+項目数には辞書間の重複を含みます。kahoは辞書データを提供します。文章の分割、単語の照合、置換、音声合成は利用側で行ってください。
 
-## JURI での検証
+## 辞書の形式
 
-リポジトリのルートで、JURI の CLI を使って個別に検証できます。
+各ファイルは `name`、`layer`、`version`、`license` などのメタデータと、項目のリスト `entries` を持ちます。
 
-```sh
-for file in dictionaries/*.yaml; do
-  juri dict validate "$file" || exit 1
-done
+```yaml
+name: example
+layer: domain
+version: 1.0.0
+license: MIT
+entries:
+  - surface: GitHub
+    reading: ギットハブ
+    case_sensitive: true
+  - surface: example
+    reading: イグザンプル
+    aliases: [Example]
 ```
 
-## ライセンス
+各項目の `surface` は表記、`reading` は読みです。どちらも必須の空でない文字列です。`aliases` は同じ読みに対応する別表記の配列、`case_sensitive` は大文字と小文字を区別するかを示す真偽値です。省略した場合は `false` として扱えます。
 
-3 辞書とも MIT です。再配布時は [LICENSE](LICENSE) と [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を添付してください。後者には piper-plus の著作権表示と許諾文、原典、変換方法を収録しています。
+`layer` は辞書の分類です。複数辞書に同じ表記がある場合は、利用側で `domain` を `standard` より優先できます。対象文字列の切り出し、単語境界、衝突時の扱いは利用側の実装に委ねられます。別表記や大小文字の区別を利用する場合も、利用側でそれぞれを実装してください。
+
+## 検証
+
+Python 3 と PyYAML を用意し、リポジトリのルートで実行します。
+
+```sh
+python -m pip install -r requirements.txt
+python tools/validate.py
+```
+
+`dictionaries/` 以下のYAMLを読み込み、構文、重複キー、必須項目と型を検査します。GitHub Actionsでもpush、プルリクエスト、手動実行時に同じ検査が動きます。
+
+## ライセンスと出典
+
+辞書はMITライセンスです。再配布時は [LICENSE](LICENSE) と [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を添付してください。出典、元データのバージョンと第三者の著作権表示は後者に記載しています。

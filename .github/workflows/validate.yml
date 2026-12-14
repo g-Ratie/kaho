@@ -15,5 +15,5 @@ jobs:
           persist-credentials: false
       - run: python3 -m venv .venv
       - run: |
-          .venv/bin/python -m pip install --only-binary=:all: PyYAML==6.0.3
+          .venv/bin/python -m pip install -r requirements.txt
       - run: .venv/bin/python tools/validate.py

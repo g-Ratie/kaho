@@ -30,6 +30,14 @@ def validate(path):
             value = entry.get(field) if isinstance(entry, dict) else None
             if not isinstance(value, str) or not value.strip():
                 raise ValueError(f"entries[{index}].{field} must be a non-empty string")
+        if "case_sensitive" in entry and not isinstance(entry["case_sensitive"], bool):
+            raise ValueError(f"entries[{index}].case_sensitive must be a boolean")
+        if "aliases" in entry:
+            aliases = entry["aliases"]
+            if not isinstance(aliases, list) or any(
+                not isinstance(alias, str) or not alias.strip() for alias in aliases
+            ):
+                raise ValueError(f"entries[{index}].aliases must be a list of non-empty strings")
     print(f"{path}: {len(entries)} entries")
 
 

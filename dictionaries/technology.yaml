@@ -1,5 +1,5 @@
-# JURI technology dictionary.
-# Written for JURI from scratch. Readings are common Japanese conventions;
+# Technology dictionary.
+# Readings follow common Japanese conventions;
 # override any of them in a user dictionary.
 name: technology
 layer: domain

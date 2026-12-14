@@ -1,6 +1,6 @@
-# JURI code vocabulary.
-# Abbreviations and words that appear inside identifiers (getUserById,
-# MAX_RETRY_COUNT) once JURI splits them. Written for JURI from scratch.
+# Code vocabulary.
+# Abbreviations and words that appear inside identifiers such as
+# getUserById or MAX_RETRY_COUNT after they are split into words.
 name: code
 layer: domain
 version: 0.1.0
