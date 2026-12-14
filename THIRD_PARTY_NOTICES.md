@@ -2,8 +2,7 @@
 
 ## piper-plus
 
-[dictionaries/piper-plus.yaml](dictionaries/piper-plus.yaml) contains entries converted from the piper-plus dictionaries.
-The conversion selects terms containing ASCII letters and resolves duplicates by priority and input order.
+Entries marked `source: piper-plus` in [technology.yaml](dictionaries/technology.yaml) incorporate terms or matching rules from the dictionaries below. The original conversion selected terms containing ASCII letters and resolved duplicates by priority and input order. Existing domain readings took precedence during consolidation.
 
 Source: [Piper Project dictionaries](https://github.com/ayutaz/piper-plus/tree/235a7dcbe5f6960d2b2e3d78730e11228dfe89e4/data/dictionaries) at `235a7dcbe5f6960d2b2e3d78730e11228dfe89e4`.
 Each input declares MIT in its metadata.

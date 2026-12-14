@@ -17,6 +17,7 @@
         "additionalProperties": false,
         "required": ["surface", "reading"],
         "properties": {
+          "source": {"$ref": "#/$defs/text"},
           "surface": {"$ref": "#/$defs/text"},
           "reading": {"$ref": "#/$defs/text"},
           "case_sensitive": {"type": "boolean", "default": false},
