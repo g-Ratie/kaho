@@ -38,14 +38,14 @@ entries:
 
 ## 検証
 
-Python 3 と PyYAML を用意し、リポジトリのルートで実行します。
+Python 3.12 を用意し、リポジトリのルートで実行します。
 
 ```sh
 python -m pip install -r requirements.txt
 python tools/validate.py
 ```
 
-`dictionaries/` 以下のYAMLを読み込み、構文、重複キー、必須項目と型を検査します。GitHub Actionsでもpush、プルリクエスト、手動実行時に同じ検査が動きます。
+`dictionaries/` 以下のYAMLを読み込み、構文、[スキーマ](dictionary.schema.json)、重複キー、表記と別表記の競合を検査します。GitHub Actionsでもpush、プルリクエスト、手動実行時に同じ検査が動きます。
 
 ## ライセンスと出典
 
