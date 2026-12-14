@@ -2,13 +2,17 @@
 
 日本語の音声読み上げに使う、技術用語と識別子の読み辞書です。YAML形式で配布しており、TTSエンジンや特定のアプリケーションを使わずに利用できます。
 
-| 辞書 | 層 | 項目数 | 内容 |
-| --- | --- | ---: | --- |
-| [technology](dictionaries/technology.yaml) | domain | 931 | 技術用語、サービス名、製品名 |
-| [code](dictionaries/code.yaml) | domain | 82 | 識別子の略語や単語 |
-| [piper-plus](dictionaries/piper-plus.yaml) | standard | 512 | piper-plus由来の英字を含む用語 |
+| 辞書 | 層 | 内容 |
+| --- | --- | --- |
+| [technology](dictionaries/technology.yaml) | domain | 技術用語、サービス名、製品名 |
+| [code](dictionaries/code.yaml) | domain | 識別子の略語や単語 |
+| [piper-plus](dictionaries/piper-plus.yaml) | standard | piper-plus由来の英字を含む用語 |
 
-項目数には辞書間の重複を含みます。kahoは辞書データを提供します。文章の分割、単語の照合、置換、音声合成は利用側で行ってください。
+kahoは辞書データを提供します。文章の分割、単語の照合、置換、音声合成は利用側で行ってください。
+
+## 辞書への参加
+
+1語から追加・修正のプルリクエストを歓迎します。[投稿ガイド](CONTRIBUTING.md) に、編集するファイルの選び方と記入例があります。読み方に迷ったら [Issue](https://github.com/g-Ratie/kaho/issues/new/choose) で相談できます。
 
 ## 辞書の形式
 
