@@ -1,0 +1,967 @@
+# JURI technology dictionary.
+# Written for JURI from scratch. Readings are common Japanese conventions;
+# override any of them in a user dictionary.
+name: technology
+layer: domain
+version: 0.2.0
+license: MIT
+entries:
+  # Platforms and services
+  - {surface: Cloudflare Workers, reading: クラウドフレア ワーカーズ}
+  - {surface: Cloudflare, reading: クラウドフレア}
+  - {surface: Workers, reading: ワーカーズ, case_sensitive: true}
+  - {surface: D1, reading: ディーワン, case_sensitive: true}
+  - {surface: R2, reading: アールツー, case_sensitive: true}
+  - {surface: GitHub Actions, reading: ギットハブ アクションズ}
+  - {surface: GitHub, reading: ギットハブ}
+  - {surface: GitLab, reading: ギットラボ}
+  - {surface: Git, reading: ギット}
+  - {surface: AWS, reading: エーダブリューエス, case_sensitive: true}
+  - {surface: Lambda, reading: ラムダ}
+  - {surface: Azure, reading: アジュール}
+  - {surface: Google Cloud, reading: グーグル クラウド}
+  - {surface: Google, reading: グーグル}
+  - {surface: Vercel, reading: ヴァーセル}
+  - {surface: Netlify, reading: ネットリファイ}
+  - {surface: Supabase, reading: スーパーベース}
+  - {surface: Firebase, reading: ファイアベース}
+  - {surface: Docker, reading: ドッカー}
+  - {surface: Kubernetes, reading: クーバネティス}
+  - {surface: k8s, reading: ケーエイツ}
+  - {surface: Terraform, reading: テラフォーム}
+  - {surface: Ansible, reading: アンシブル}
+  - {surface: nginx, reading: エンジンエックス}
+  - {surface: Apache, reading: アパッチ}
+  - {surface: Prometheus, reading: プロメテウス}
+  - {surface: Grafana, reading: グラファナ}
+  - {surface: Slack, reading: スラック}
+  - {surface: Discord, reading: ディスコード}
+  - {surface: Notion, reading: ノーション}
+  - {surface: Figma, reading: フィグマ}
+  - {surface: Hugging Face, reading: ハギング フェイス}
+  - {surface: Open WebUI, reading: オープン ウェブユーアイ}
+  - {surface: Hermes, reading: ヘルメス}
+  - {surface: JURI, reading: ジュリ, case_sensitive: true}
+  - {surface: Irodori, reading: イロドリ}
+  - {surface: OpenAI, reading: オープンエーアイ}
+  - {surface: ChatGPT, reading: チャットジーピーティー}
+  - {surface: Claude, reading: クロード}
+  - {surface: Anthropic, reading: アンソロピック}
+  - {surface: Gemini, reading: ジェミニ}
+  - {surface: NVIDIA, reading: エヌビディア}
+  - {surface: CUDA, reading: クーダ}
+
+  # Languages and runtimes
+  - {surface: TypeScript, reading: タイプスクリプト}
+  - {surface: JavaScript, reading: ジャバスクリプト}
+  - {surface: Python, reading: パイソン}
+  - {surface: Rust, reading: ラスト}
+  - {surface: Go, reading: ゴー, case_sensitive: true}
+  - {surface: Golang, reading: ゴーラング}
+  - {surface: "C#", reading: シーシャープ, case_sensitive: true}
+  - {surface: "C++", reading: シープラスプラス, case_sensitive: true}
+  - {surface: "F#", reading: エフシャープ, case_sensitive: true}
+  - {surface: Java, reading: ジャバ}
+  - {surface: Kotlin, reading: コトリン}
+  - {surface: Swift, reading: スウィフト}
+  - {surface: Ruby, reading: ルビー}
+  - {surface: Node.js, reading: ノードジェイエス}
+  - {surface: Deno, reading: ディーノ}
+  - {surface: Bun, reading: バン, case_sensitive: true}
+  - {surface: WebAssembly, reading: ウェブアセンブリ}
+  - {surface: Wasm, reading: ワズム}
+
+  # Frameworks and libraries
+  - {surface: React, reading: リアクト}
+  - {surface: Next.js, reading: ネクストジェイエス}
+  - {surface: Vue.js, reading: ビュージェイエス}
+  - {surface: Vue, reading: ビュー}
+  - {surface: Nuxt, reading: ナクスト}
+  - {surface: Svelte, reading: スベルト}
+  - {surface: Vite, reading: ヴィート}
+  - {surface: webpack, reading: ウェブパック}
+  - {surface: Tailwind CSS, reading: テイルウィンド シーエスエス}
+  - {surface: Tailwind, reading: テイルウィンド}
+  - {surface: Hono, reading: ホノ}
+  - {surface: Drizzle, reading: ドリズル}
+  - {surface: Prisma, reading: プリズマ}
+  - {surface: FastAPI, reading: ファストエーピーアイ}
+  - {surface: Django, reading: ジャンゴ}
+  - {surface: Flask, reading: フラスク}
+  - {surface: pytest, reading: パイテスト}
+  - {surface: PyTorch, reading: パイトーチ}
+  - {surface: TensorFlow, reading: テンソルフロー}
+  - {surface: LangChain, reading: ラングチェーン}
+
+  # Data and formats
+  - {surface: PostgreSQL, reading: ポストグレスキューエル, aliases: [Postgres]}
+  - {surface: MySQL, reading: マイエスキューエル}
+  - {surface: SQLite, reading: エスキューライト}
+  - {surface: Redis, reading: レディス}
+  - {surface: MongoDB, reading: モンゴディービー}
+  - {surface: GraphQL, reading: グラフキューエル}
+  - {surface: gRPC, reading: ジーアールピーシー}
+  - {surface: REST, reading: レスト, case_sensitive: true}
+  - {surface: OAuth, reading: オーオース}
+  - {surface: WebSocket, reading: ウェブソケット}
+  - {surface: JSON, reading: ジェイソン}
+  - {surface: YAML, reading: ヤムル}
+  - {surface: TOML, reading: トムル}
+  - {surface: Markdown, reading: マークダウン}
+  - {surface: ORM, reading: オーアールエム, case_sensitive: true}
+  - {surface: API, reading: エーピーアイ, case_sensitive: true}
+  - {surface: MCP, reading: エムシーピー, case_sensitive: true}
+  - {surface: SaaS, reading: サース, case_sensitive: true}
+  - {surface: PaaS, reading: パース, case_sensitive: true}
+  - {surface: Wi-Fi, reading: ワイファイ}
+
+  # Operating systems and tools
+  - {surface: Linux, reading: リナックス}
+  - {surface: Ubuntu, reading: ウブントゥ}
+  - {surface: macOS, reading: マックオーエス}
+  - {surface: iOS, reading: アイオーエス}
+  - {surface: Android, reading: アンドロイド}
+  - {surface: Windows, reading: ウィンドウズ}
+  - {surface: Visual Studio Code, reading: ビジュアル スタジオ コード}
+  - {surface: VS Code, reading: ブイエス コード, aliases: [VSCode]}
+  - {surface: Vim, reading: ヴィム}
+  - {surface: Neovim, reading: ネオヴィム}
+  - {surface: Emacs, reading: イーマックス}
+  - {surface: tmux, reading: ティーマックス}
+  - {surface: npm, reading: エヌピーエム}
+  - {surface: pnpm, reading: ピーエヌピーエム}
+  - {surface: yarn, reading: ヤーン}
+  - {surface: pip, reading: ピップ}
+  - {surface: uv, reading: ユーブイ, case_sensitive: true}
+  - {surface: localhost, reading: ローカルホスト}
+
+  # Common English words in developer Japanese
+  - {surface: Server, reading: サーバー}
+  - {surface: Client, reading: クライアント}
+  - {surface: install, reading: インストール}
+  - {surface: commit, reading: コミット}
+  - {surface: push, reading: プッシュ}
+  - {surface: pull request, reading: プルリクエスト}
+  - {surface: merge, reading: マージ}
+  - {surface: deploy, reading: デプロイ}
+  - {surface: build, reading: ビルド}
+  - {surface: debug, reading: デバッグ}
+  - {surface: README, reading: リードミー}
+  - {surface: TODO, reading: トゥードゥー, case_sensitive: true}
+  # Programming concepts in developer Japanese
+  - {surface: callback, reading: コールバック}
+  - {surface: closure, reading: クロージャ}
+  - {surface: iterator, reading: イテレータ}
+  - {surface: generator, reading: ジェネレータ}
+  - {surface: decorator, reading: デコレータ}
+  - {surface: middleware, reading: ミドルウェア}
+  - {surface: endpoint, reading: エンドポイント}
+  - {surface: payload, reading: ペイロード}
+  - {surface: schema, reading: スキーマ}
+  - {surface: migration, reading: マイグレーション}
+  - {surface: rollback, reading: ロールバック}
+  - {surface: refactor, reading: リファクタ}
+  - {surface: refactoring, reading: リファクタリング}
+  - {surface: lint, reading: リント}
+  - {surface: linter, reading: リンター}
+  - {surface: formatter, reading: フォーマッター}
+  - {surface: tokenizer, reading: トークナイザー}
+  - {surface: embedding, reading: エンベディング}
+  - {surface: embeddings, reading: エンベディングス}
+  - {surface: inference, reading: インファレンス}
+  - {surface: quantization, reading: 量子化}
+  - {surface: boolean, reading: ブーリアン}
+  - {surface: integer, reading: インテジャー}
+  - {surface: float, reading: フロート}
+  - {surface: string, reading: ストリング}
+  - {surface: array, reading: アレイ}
+  - {surface: tuple, reading: タプル}
+  - {surface: struct, reading: ストラクト}
+  - {surface: interface, reading: インターフェース}
+  - {surface: namespace, reading: ネームスペース}
+  - {surface: mutex, reading: ミューテックス}
+  - {surface: semaphore, reading: セマフォ}
+  - {surface: deadlock, reading: デッドロック}
+  - {surface: thread, reading: スレッド}
+  - {surface: coroutine, reading: コルーチン}
+  - {surface: goroutine, reading: ゴルーチン}
+  - {surface: heap, reading: ヒープ}
+  - {surface: stack, reading: スタック}
+  - {surface: pointer, reading: ポインタ}
+  - {surface: NaN, reading: ナン, case_sensitive: true}
+  - {surface: regexp, reading: レグエクスプ}
+  - {surface: stdio, reading: スタンダードアイオー}
+  - {surface: monorepo, reading: モノレポ}
+  - {surface: repository, reading: リポジトリ}
+  - {surface: branch, reading: ブランチ}
+  - {surface: rebase, reading: リベース}
+  - {surface: cherry-pick, reading: チェリーピック}
+  - {surface: stash, reading: スタッシュ}
+  - {surface: checkout, reading: チェックアウト}
+  - {surface: clone, reading: クローン}
+  - {surface: fork, reading: フォーク}
+  - {surface: diff, reading: ディフ}
+  - {surface: patch, reading: パッチ}
+  - {surface: hotfix, reading: ホットフィックス}
+  - {surface: release, reading: リリース}
+  - {surface: changelog, reading: チェンジログ}
+  - {surface: issue, reading: イシュー}
+  - {surface: workflow, reading: ワークフロー}
+  - {surface: pipeline, reading: パイプライン}
+  - {surface: runner, reading: ランナー}
+  - {surface: artifact, reading: アーティファクト}
+  - {surface: container, reading: コンテナ}
+  - {surface: cluster, reading: クラスタ}
+  - {surface: pod, reading: ポッド}
+  - {surface: ingress, reading: イングレス}
+  - {surface: sidecar, reading: サイドカー}
+  - {surface: replica, reading: レプリカ}
+  - {surface: shard, reading: シャード}
+  - {surface: sharding, reading: シャーディング}
+  - {surface: index, reading: インデックス}
+  - {surface: query, reading: クエリ}
+  - {surface: transaction, reading: トランザクション}
+  - {surface: cache, reading: キャッシュ}
+  - {surface: queue, reading: キュー}
+  - {surface: webhook, reading: ウェブフック}
+  - {surface: handler, reading: ハンドラ}
+  - {surface: listener, reading: リスナー}
+  - {surface: router, reading: ルーター}
+  - {surface: controller, reading: コントローラ}
+  - {surface: resolver, reading: リゾルバ}
+  - {surface: serializer, reading: シリアライザ}
+  - {surface: parser, reading: パーサー}
+  - {surface: compiler, reading: コンパイラ}
+  - {surface: interpreter, reading: インタープリタ}
+  - {surface: transpiler, reading: トランスパイラ}
+  - {surface: bundler, reading: バンドラ}
+  - {surface: runtime, reading: ランタイム}
+  - {surface: framework, reading: フレームワーク}
+  - {surface: library, reading: ライブラリ}
+  - {surface: package, reading: パッケージ}
+  - {surface: module, reading: モジュール}
+  - {surface: plugin, reading: プラグイン}
+  - {surface: dependency, reading: ディペンデンシー}
+  - {surface: dependencies, reading: ディペンデンシーズ}
+  - {surface: configuration, reading: コンフィギュレーション}
+  - {surface: environment, reading: エンバイロメント}
+  - {surface: variable, reading: バリアブル}
+  - {surface: function, reading: ファンクション}
+  - {surface: method, reading: メソッド}
+  - {surface: class, reading: クラス}
+  - {surface: object, reading: オブジェクト}
+  - {surface: instance, reading: インスタンス}
+  - {surface: property, reading: プロパティ}
+  - {surface: attribute, reading: アトリビュート}
+  - {surface: parameter, reading: パラメータ}
+  - {surface: argument, reading: アーギュメント}
+  - {surface: exception, reading: エクセプション}
+  - {surface: timeout, reading: タイムアウト}
+  - {surface: fallback, reading: フォールバック}
+  - {surface: latency, reading: レイテンシ}
+  - {surface: throughput, reading: スループット}
+  - {surface: benchmark, reading: ベンチマーク}
+  - {surface: profiler, reading: プロファイラ}
+  - {surface: breakpoint, reading: ブレークポイント}
+  - {surface: stack trace, reading: スタックトレース}
+  - {surface: traceback, reading: トレースバック}
+  - {surface: snapshot, reading: スナップショット}
+  - {surface: mock, reading: モック}
+  - {surface: stub, reading: スタブ}
+  - {surface: fixture, reading: フィクスチャ}
+  - {surface: coverage, reading: カバレッジ}
+  - {surface: unit test, reading: ユニットテスト}
+  - {surface: end-to-end, reading: エンドツーエンド}
+  - {surface: frontend, reading: フロントエンド}
+  - {surface: backend, reading: バックエンド}
+  - {surface: full-stack, reading: フルスタック}
+  - {surface: serverless, reading: サーバーレス}
+  - {surface: microservice, reading: マイクロサービス}
+  - {surface: microservices, reading: マイクロサービス}
+  - {surface: observability, reading: オブザーバビリティ}
+  - {surface: telemetry, reading: テレメトリ}
+  - {surface: dashboard, reading: ダッシュボード}
+  - {surface: token, reading: トークン}
+  - {surface: prompt, reading: プロンプト}
+  - {surface: agent, reading: エージェント}
+  - {surface: tool call, reading: ツールコール}
+  - {surface: fine-tuning, reading: ファインチューニング}
+  - {surface: checkpoint, reading: チェックポイント}
+  - {surface: dataset, reading: データセット}
+  - {surface: batch, reading: バッチ}
+  - {surface: epoch, reading: エポック}
+  - {surface: gradient, reading: グラディエント}
+  - {surface: tensor, reading: テンソル}
+  - {surface: GC, reading: ジーシー, case_sensitive: true}
+
+  # Shell and command line tools
+  - {surface: sudo, reading: スードゥー}
+  - {surface: chmod, reading: チェンジモード}
+  - {surface: chown, reading: チェンジオーナー}
+  - {surface: grep, reading: グレップ}
+  - {surface: ripgrep, reading: リップグレップ}
+  - {surface: sed, reading: セド, case_sensitive: true}
+  - {surface: awk, reading: オーク, case_sensitive: true}
+  - {surface: curl, reading: カール}
+  - {surface: wget, reading: ダブリューゲット}
+  - {surface: ssh, reading: エスエスエイチ}
+  - {surface: scp, reading: エスシーピー}
+  - {surface: rsync, reading: アールシンク}
+  - {surface: cron, reading: クーロン}
+  - {surface: crontab, reading: クーロンタブ}
+  - {surface: systemd, reading: システムディー}
+  - {surface: systemctl, reading: システムコントロール}
+  - {surface: journalctl, reading: ジャーナルコントロール}
+  - {surface: kubectl, reading: キューブコントロール}
+  - {surface: apt, reading: アプト, case_sensitive: true}
+  - {surface: apt-get, reading: アプトゲット}
+  - {surface: Homebrew, reading: ホームブリュー}
+  - {surface: brew, reading: ブリュー}
+  - {surface: Zsh, reading: ズィーシェル}
+  - {surface: Bash, reading: バッシュ}
+  - {surface: PowerShell, reading: パワーシェル}
+  - {surface: WSL, reading: ダブリューエスエル, case_sensitive: true}
+  - {surface: iTerm, reading: アイターム}
+  - {surface: Alacritty, reading: アラクリッティ}
+  - {surface: WezTerm, reading: ウェズターム}
+  - {surface: Makefile, reading: メイクファイル}
+  - {surface: Dockerfile, reading: ドッカーファイル}
+  - {surface: dotenv, reading: ドットエンブ}
+  - {surface: cd, reading: シーディー, case_sensitive: true}
+  - {surface: ls, reading: エルエス, case_sensitive: true}
+  - {surface: mkdir, reading: メイクディレクトリ}
+  - {surface: rm, reading: アールエム, case_sensitive: true}
+  - {surface: tar, reading: ター, case_sensitive: true}
+  - {surface: gzip, reading: ジージップ}
+  - {surface: zip, reading: ジップ}
+  - {surface: jq, reading: ジェイキュー, case_sensitive: true}
+  - {surface: fzf, reading: エフゼットエフ}
+  - {surface: htop, reading: エイチトップ}
+  - {surface: lsof, reading: エルエスオーエフ}
+  - {surface: netcat, reading: ネットキャット}
+  - {surface: nmap, reading: エヌマップ}
+  - {surface: tcpdump, reading: ティーシーピーダンプ}
+  - {surface: strace, reading: エストレース}
+  - {surface: gdb, reading: ジーディービー}
+  - {surface: lldb, reading: エルエルディービー}
+  - {surface: Valgrind, reading: ヴァルグリンド}
+  - {surface: nvm, reading: エヌブイエム}
+  - {surface: pyenv, reading: パイエンブ}
+  - {surface: rbenv, reading: アールビーエンブ}
+  - {surface: asdf, reading: エーエスディーエフ}
+  - {surface: mise, reading: ミーズ, case_sensitive: true}
+  - {surface: direnv, reading: ディレンブ}
+  - {surface: npx, reading: エヌピーエックス}
+  - {surface: pipx, reading: ピップエックス}
+  - {surface: venv, reading: ブイエンブ}
+  - {surface: virtualenv, reading: バーチャルエンブ}
+  - {surface: Conda, reading: コンダ}
+  - {surface: Anaconda, reading: アナコンダ}
+  - {surface: Poetry, reading: ポエトリー, case_sensitive: true}
+  - {surface: Hatch, reading: ハッチ, case_sensitive: true}
+  - {surface: setuptools, reading: セットアップツールズ}
+  - {surface: PyPI, reading: パイピーアイ}
+  - {surface: conda-forge, reading: コンダフォージ}
+
+  # Python ecosystem
+  - {surface: Ruff, reading: ラフ, case_sensitive: true}
+  - {surface: mypy, reading: マイパイ}
+  - {surface: Pyright, reading: パイライト}
+  - {surface: Pylance, reading: パイランス}
+  - {surface: Black, reading: ブラック, case_sensitive: true}
+  - {surface: isort, reading: アイソート}
+  - {surface: Flake8, reading: フレークエイト}
+  - {surface: Pylint, reading: パイリント}
+  - {surface: Pydantic, reading: パイダンティック}
+  - {surface: SQLAlchemy, reading: エスキューエルアルケミー}
+  - {surface: Alembic, reading: アレンビック}
+  - {surface: Jinja, reading: ジンジャ}
+  - {surface: Jinja2, reading: ジンジャツー}
+  - {surface: Gunicorn, reading: ジーユニコーン}
+  - {surface: Uvicorn, reading: ユービコーン}
+  - {surface: Starlette, reading: スターレット}
+  - {surface: Celery, reading: セロリ}
+  - {surface: asyncio, reading: エイシンクアイオー}
+  - {surface: aiohttp, reading: エーアイオーエイチティーティーピー}
+  - {surface: httpx, reading: エイチティーティーピーエックス}
+  - {surface: requests, reading: リクエスツ, case_sensitive: true}
+  - {surface: NumPy, reading: ナンパイ}
+  - {surface: pandas, reading: パンダス}
+  - {surface: Polars, reading: ポーラーズ}
+  - {surface: SciPy, reading: サイパイ}
+  - {surface: scikit-learn, reading: サイキットラーン}
+  - {surface: sklearn, reading: エスケーラーン}
+  - {surface: Matplotlib, reading: マットプロットリブ}
+  - {surface: seaborn, reading: シーボーン}
+  - {surface: Plotly, reading: プロットリー}
+  - {surface: Jupyter, reading: ジュピター}
+  - {surface: JupyterLab, reading: ジュピターラボ}
+  - {surface: IPython, reading: アイパイソン}
+  - {surface: Colab, reading: コラボ}
+  - {surface: Keras, reading: ケラス}
+  - {surface: JAX, reading: ジャックス, case_sensitive: true}
+  - {surface: ONNX, reading: オニキス, case_sensitive: true}
+  - {surface: Transformers, reading: トランスフォーマーズ, case_sensitive: true}
+  - {surface: Diffusers, reading: ディフューザーズ}
+  - {surface: Streamlit, reading: ストリームリット}
+  - {surface: Gradio, reading: グラディオ}
+  - {surface: Typer, reading: タイパー}
+  - {surface: Click, reading: クリック, case_sensitive: true}
+  - {surface: tqdm, reading: ティーキューディーエム}
+  - {surface: Cython, reading: サイソン}
+  - {surface: CPython, reading: シーパイソン}
+  - {surface: PyPy, reading: パイパイ}
+  - {surface: GIL, reading: ギル, case_sensitive: true}
+  - {surface: dataclass, reading: データクラス}
+  - {surface: dataclasses, reading: データクラシーズ}
+  - {surface: pytest-asyncio, reading: パイテストエイシンクアイオー}
+  - {surface: tox, reading: トックス, case_sensitive: true}
+  - {surface: nox, reading: ノックス, case_sensitive: true}
+  - {surface: Sphinx, reading: スフィンクス}
+  - {surface: MkDocs, reading: エムケードックス}
+  - {surface: OpenCV, reading: オープンシーブイ}
+  - {surface: Pillow, reading: ピロー, case_sensitive: true}
+  - {surface: spaCy, reading: スペイシー}
+  - {surface: NLTK, reading: エヌエルティーケー, case_sensitive: true}
+  - {surface: MeCab, reading: メカブ}
+  - {surface: Sudachi, reading: スダチ}
+  - {surface: Janome, reading: ジャノメ}
+  - {surface: OpenJTalk, reading: オープンジェイトーク}
+  - {surface: pyopenjtalk, reading: パイオープンジェイトーク}
+
+  # JavaScript and TypeScript ecosystem
+  - {surface: ESLint, reading: イーエスリント}
+  - {surface: Prettier, reading: プリティア}
+  - {surface: Biome, reading: バイオーム, case_sensitive: true}
+  - {surface: tsc, reading: ティーエスシー, case_sensitive: true}
+  - {surface: tsconfig, reading: ティーエスコンフィグ}
+  - {surface: tsx, reading: ティーエスエックス, case_sensitive: true}
+  - {surface: jsx, reading: ジェイエスエックス}
+  - {surface: TSX, reading: ティーエスエックス, case_sensitive: true}
+  - {surface: ESM, reading: イーエスエム, case_sensitive: true}
+  - {surface: CommonJS, reading: コモンジェイエス}
+  - {surface: ECMAScript, reading: エクマスクリプト}
+  - {surface: ES6, reading: イーエスシックス}
+  - {surface: Babel, reading: バベル}
+  - {surface: Rollup, reading: ロールアップ}
+  - {surface: esbuild, reading: イーエスビルド}
+  - {surface: SWC, reading: エスダブリューシー, case_sensitive: true}
+  - {surface: Turbopack, reading: ターボパック}
+  - {surface: Parcel, reading: パーセル, case_sensitive: true}
+  - {surface: Rspack, reading: アールエスパック}
+  - {surface: Storybook, reading: ストーリーブック}
+  - {surface: Axios, reading: アクシオス}
+  - {surface: Zustand, reading: ズースタンド}
+  - {surface: Redux, reading: リダックス}
+  - {surface: Jotai, reading: ジョータイ}
+  - {surface: Recoil, reading: リコイル, case_sensitive: true}
+  - {surface: MobX, reading: モブエックス}
+  - {surface: RxJS, reading: アールエックスジェイエス}
+  - {surface: jQuery, reading: ジェイクエリー}
+  - {surface: Lodash, reading: ロダッシュ}
+  - {surface: NestJS, reading: ネストジェイエス}
+  - {surface: Fastify, reading: ファスティファイ}
+  - {surface: Koa, reading: コア, case_sensitive: true}
+  - {surface: Gatsby, reading: ギャツビー}
+  - {surface: SolidJS, reading: ソリッドジェイエス}
+  - {surface: Qwik, reading: クイック, case_sensitive: true}
+  - {surface: Ember, reading: エンバー, case_sensitive: true}
+  - {surface: Electron, reading: エレクトロン}
+  - {surface: Tauri, reading: タウリ}
+  - {surface: Three.js, reading: スリージェイエス}
+  - {surface: D3.js, reading: ディースリージェイエス}
+  - {surface: Chart.js, reading: チャートジェイエス}
+  - {surface: Socket.IO, reading: ソケットアイオー}
+  - {surface: tRPC, reading: ティーアールピーシー}
+  - {surface: Zod, reading: ゾッド}
+  - {surface: Valibot, reading: バリボット}
+  - {surface: TanStack, reading: タンスタック}
+  - {surface: React Query, reading: リアクトクエリ}
+  - {surface: React Router, reading: リアクトルーター}
+  - {surface: React Native, reading: リアクトネイティブ}
+  - {surface: Expo, reading: エキスポ, case_sensitive: true}
+  - {surface: shadcn/ui, reading: シャドシーエヌユーアイ}
+  - {surface: shadcn, reading: シャドシーエヌ}
+  - {surface: Radix, reading: ラディックス}
+  - {surface: Chakra UI, reading: チャクラユーアイ}
+  - {surface: MUI, reading: エムユーアイ, case_sensitive: true}
+  - {surface: Material UI, reading: マテリアルユーアイ}
+  - {surface: Bootstrap, reading: ブートストラップ}
+  - {surface: Sass, reading: サス, case_sensitive: true}
+  - {surface: SCSS, reading: エスシーエスエス, case_sensitive: true}
+  - {surface: PostCSS, reading: ポストシーエスエス}
+  - {surface: styled-components, reading: スタイルドコンポーネンツ}
+  - {surface: Emotion, reading: エモーション, case_sensitive: true}
+  - {surface: Vitest, reading: ヴィーテスト}
+  - {surface: Jest, reading: ジェスト}
+  - {surface: Mocha, reading: モカ, case_sensitive: true}
+  - {surface: Cypress, reading: サイプレス}
+  - {surface: Playwright, reading: プレイライト}
+  - {surface: Puppeteer, reading: パペティア}
+  - {surface: Selenium, reading: セレニウム}
+  - {surface: Husky, reading: ハスキー}
+  - {surface: lint-staged, reading: リントステージド}
+  - {surface: Turborepo, reading: ターボレポ}
+  - {surface: Nx, reading: エヌエックス, case_sensitive: true}
+  - {surface: Lerna, reading: レルナ}
+  - {surface: Volta, reading: ボルタ, case_sensitive: true}
+  - {surface: Corepack, reading: コアパック}
+  - {surface: node_modules, reading: ノードモジュールズ}
+  - {surface: package.json, reading: パッケージジェイソン}
+  - {surface: package-lock.json, reading: パッケージロックジェイソン}
+  - {surface: Angular, reading: アンギュラー}
+  - {surface: SvelteKit, reading: スベルトキット}
+  - {surface: Astro, reading: アストロ, case_sensitive: true}
+  - {surface: Remix, reading: リミックス, case_sensitive: true}
+  - {surface: Express, reading: エクスプレス, case_sensitive: true}
+  - {surface: htmx, reading: エイチティーエムエックス}
+  - {surface: Alpine.js, reading: アルパインジェイエス}
+  - {surface: Web Components, reading: ウェブコンポーネンツ}
+  - {surface: Service Worker, reading: サービスワーカー}
+  - {surface: IndexedDB, reading: インデックスドディービー}
+  - {surface: localStorage, reading: ローカルストレージ}
+  - {surface: WebRTC, reading: ウェブアールティーシー}
+  - {surface: WebGL, reading: ウェブジーエル}
+  - {surface: WebGPU, reading: ウェブジーピーユー}
+  - {surface: PWA, reading: ピーダブリューエー, case_sensitive: true}
+  - {surface: SSR, reading: エスエスアール, case_sensitive: true}
+  - {surface: SSG, reading: エスエスジー, case_sensitive: true}
+  - {surface: ISR, reading: アイエスアール, case_sensitive: true}
+  - {surface: CSR, reading: シーエスアール, case_sensitive: true}
+  - {surface: SPA, reading: エスピーエー, case_sensitive: true}
+  - {surface: DOM, reading: ドム, case_sensitive: true}
+  - {surface: CSS, reading: シーエスエス, case_sensitive: true}
+  - {surface: HTML, reading: エイチティーエムエル, case_sensitive: true}
+  - {surface: SVG, reading: エスブイジー, case_sensitive: true}
+
+  # Rust, Go, JVM, .NET and other languages
+  - {surface: Cargo, reading: カーゴ, case_sensitive: true}
+  - {surface: crates.io, reading: クレーツアイオー}
+  - {surface: crate, reading: クレート}
+  - {surface: rustup, reading: ラストアップ}
+  - {surface: rustc, reading: ラストシー}
+  - {surface: rustfmt, reading: ラストフォーマット}
+  - {surface: Clippy, reading: クリッピー}
+  - {surface: tokio, reading: トキオ}
+  - {surface: serde, reading: サーデ}
+  - {surface: Axum, reading: アクサム}
+  - {surface: Actix, reading: アクティックス}
+  - {surface: Bevy, reading: ベビー, case_sensitive: true}
+  - {surface: gofmt, reading: ゴーフォーマット}
+  - {surface: Gin, reading: ジン, case_sensitive: true}
+  - {surface: Fiber, reading: ファイバー, case_sensitive: true}
+  - {surface: Cobra, reading: コブラ, case_sensitive: true}
+  - {surface: Gradle, reading: グレードル}
+  - {surface: Maven, reading: メイブン}
+  - {surface: Bazel, reading: ベイゼル}
+  - {surface: CMake, reading: シーメイク}
+  - {surface: Ninja, reading: ニンジャ, case_sensitive: true}
+  - {surface: Meson, reading: メソン, case_sensitive: true}
+  - {surface: Spring Boot, reading: スプリングブート}
+  - {surface: Hibernate, reading: ハイバネート}
+  - {surface: JUnit, reading: ジェイユニット}
+  - {surface: Mockito, reading: モッキート}
+  - {surface: JVM, reading: ジェイブイエム, case_sensitive: true}
+  - {surface: JDK, reading: ジェイディーケー, case_sensitive: true}
+  - {surface: JRE, reading: ジェイアールイー, case_sensitive: true}
+  - {surface: GraalVM, reading: グラールブイエム}
+  - {surface: Tomcat, reading: トムキャット}
+  - {surface: Scala, reading: スカラ, case_sensitive: true}
+  - {surface: Groovy, reading: グルービー}
+  - {surface: Clojure, reading: クロージャー}
+  - {surface: Elixir, reading: エリクサー}
+  - {surface: Erlang, reading: アーラン}
+  - {surface: Haskell, reading: ハスケル}
+  - {surface: OCaml, reading: オーキャムル}
+  - {surface: Zig, reading: ジグ, case_sensitive: true}
+  - {surface: Nim, reading: ニム, case_sensitive: true}
+  - {surface: Lua, reading: ルア, case_sensitive: true}
+  - {surface: Perl, reading: パール, case_sensitive: true}
+  - {surface: PHP, reading: ピーエイチピー, case_sensitive: true}
+  - {surface: Laravel, reading: ララベル}
+  - {surface: Symfony, reading: シンフォニー}
+  - {surface: Composer, reading: コンポーザー, case_sensitive: true}
+  - {surface: Rails, reading: レイルズ, case_sensitive: true}
+  - {surface: Ruby on Rails, reading: ルビーオンレイルズ}
+  - {surface: Sinatra, reading: シナトラ}
+  - {surface: RSpec, reading: アールスペック}
+  - {surface: RubyGems, reading: ルビージェムズ}
+  - {surface: Sidekiq, reading: サイドキック}
+  - {surface: Dart, reading: ダート, case_sensitive: true}
+  - {surface: Flutter, reading: フラッター}
+  - {surface: SwiftUI, reading: スウィフトユーアイ}
+  - {surface: UIKit, reading: ユーアイキット}
+  - {surface: Xcode, reading: エックスコード}
+  - {surface: CocoaPods, reading: ココアポッズ}
+  - {surface: Jetpack Compose, reading: ジェットパックコンポーズ}
+  - {surface: Android Studio, reading: アンドロイドスタジオ}
+  - {surface: ".NET", reading: ドットネット, case_sensitive: true}
+  - {surface: ASP.NET, reading: エーエスピードットネット}
+  - {surface: NuGet, reading: ニューゲット}
+  - {surface: Blazor, reading: ブレイザー}
+  - {surface: Unity, reading: ユニティ, case_sensitive: true}
+  - {surface: Unreal Engine, reading: アンリアルエンジン}
+  - {surface: Godot, reading: ゴドー}
+  - {surface: LLVM, reading: エルエルブイエム, case_sensitive: true}
+  - {surface: Clang, reading: クラング}
+  - {surface: GCC, reading: ジーシーシー, case_sensitive: true}
+  - {surface: glibc, reading: ジーリブシー}
+  - {surface: musl, reading: マッスル}
+  - {surface: SQL, reading: エスキューエル, case_sensitive: true}
+  - {surface: NoSQL, reading: ノーエスキューエル}
+  - {surface: Solidity, reading: ソリディティ}
+  - {surface: R言語, reading: アール言語}
+  - {surface: MATLAB, reading: マトラボ}
+  - {surface: Julia, reading: ジュリア, case_sensitive: true}
+  - {surface: COBOL, reading: コボル}
+  - {surface: Fortran, reading: フォートラン}
+  - {surface: Assembly, reading: アセンブリ, case_sensitive: true}
+
+  # Infrastructure, cloud and operations
+  - {surface: Helm, reading: ヘルム, case_sensitive: true}
+  - {surface: Podman, reading: ポッドマン}
+  - {surface: containerd, reading: コンテナディー}
+  - {surface: etcd, reading: エトセディー}
+  - {surface: Envoy, reading: エンボイ}
+  - {surface: Istio, reading: イスティオ}
+  - {surface: Linkerd, reading: リンカーディー}
+  - {surface: Traefik, reading: トラフィック}
+  - {surface: Caddy, reading: キャディ}
+  - {surface: HAProxy, reading: エイチエープロキシ}
+  - {surface: RabbitMQ, reading: ラビットエムキュー}
+  - {surface: NATS, reading: ナッツ, case_sensitive: true}
+  - {surface: Kafka, reading: カフカ}
+  - {surface: Pulsar, reading: パルサー, case_sensitive: true}
+  - {surface: ClickHouse, reading: クリックハウス}
+  - {surface: DuckDB, reading: ダックディービー}
+  - {surface: Cassandra, reading: カサンドラ}
+  - {surface: DynamoDB, reading: ダイナモディービー}
+  - {surface: Firestore, reading: ファイアストア}
+  - {surface: Neo4j, reading: ネオフォージェイ}
+  - {surface: Elasticsearch, reading: エラスティックサーチ}
+  - {surface: OpenSearch, reading: オープンサーチ}
+  - {surface: Pinecone, reading: パインコーン}
+  - {surface: Qdrant, reading: クアドラント}
+  - {surface: Weaviate, reading: ウィービエイト}
+  - {surface: Chroma, reading: クロマ, case_sensitive: true}
+  - {surface: pgvector, reading: ピージーベクター}
+  - {surface: FAISS, reading: ファイス, case_sensitive: true}
+  - {surface: MariaDB, reading: マリアディービー}
+  - {surface: CockroachDB, reading: コックローチディービー}
+  - {surface: TiDB, reading: タイディービー}
+  - {surface: Snowflake, reading: スノーフレーク, case_sensitive: true}
+  - {surface: BigQuery, reading: ビッグクエリ}
+  - {surface: Redshift, reading: レッドシフト}
+  - {surface: Databricks, reading: データブリックス}
+  - {surface: Airflow, reading: エアフロー}
+  - {surface: dbt, reading: ディービーティー, case_sensitive: true}
+  - {surface: Spark, reading: スパーク, case_sensitive: true}
+  - {surface: Hadoop, reading: ハドゥープ}
+  - {surface: Memcached, reading: メムキャッシュディー}
+  - {surface: Valkey, reading: バルキー}
+  - {surface: Turso, reading: タルソ}
+  - {surface: Neon, reading: ネオン, case_sensitive: true}
+  - {surface: PlanetScale, reading: プラネットスケール}
+  - {surface: Upstash, reading: アップスタッシュ}
+  - {surface: OpenTelemetry, reading: オープンテレメトリ}
+  - {surface: Sentry, reading: セントリー}
+  - {surface: Datadog, reading: データドッグ}
+  - {surface: New Relic, reading: ニューレリック}
+  - {surface: Jaeger, reading: イェーガー}
+  - {surface: Zipkin, reading: ジップキン}
+  - {surface: Loki, reading: ロキ, case_sensitive: true}
+  - {surface: Kibana, reading: キバナ}
+  - {surface: Logstash, reading: ログスタッシュ}
+  - {surface: Fluentd, reading: フルエントディー}
+  - {surface: PagerDuty, reading: ページャーデューティ}
+  - {surface: Pulumi, reading: プルミ}
+  - {surface: Chef, reading: シェフ, case_sensitive: true}
+  - {surface: Puppet, reading: パペット, case_sensitive: true}
+  - {surface: Vagrant, reading: ベイグラント}
+  - {surface: Packer, reading: パッカー, case_sensitive: true}
+  - {surface: Vault, reading: ボルト, case_sensitive: true}
+  - {surface: Consul, reading: コンサル, case_sensitive: true}
+  - {surface: Nomad, reading: ノマド, case_sensitive: true}
+  - {surface: Jenkins, reading: ジェンキンス}
+  - {surface: CircleCI, reading: サークルシーアイ}
+  - {surface: Travis CI, reading: トラビスシーアイ}
+  - {surface: Argo CD, reading: アルゴシーディー}
+  - {surface: ArgoCD, reading: アルゴシーディー}
+  - {surface: Flux, reading: フラックス, case_sensitive: true}
+  - {surface: Tekton, reading: テクトン}
+  - {surface: Spinnaker, reading: スピネーカー}
+  - {surface: SonarQube, reading: ソナーキューブ}
+  - {surface: Snyk, reading: スニーク}
+  - {surface: Dependabot, reading: ディペンダボット}
+  - {surface: Renovate, reading: リノベート, case_sensitive: true}
+  - {surface: Codecov, reading: コードコブ}
+  - {surface: pre-commit, reading: プリコミット}
+  - {surface: Bitbucket, reading: ビットバケット}
+  - {surface: Jira, reading: ジラ}
+  - {surface: Confluence, reading: コンフルエンス}
+  - {surface: Trello, reading: トレロ}
+  - {surface: Asana, reading: アサナ}
+  - {surface: Fly.io, reading: フライアイオー}
+  - {surface: Render, reading: レンダー, case_sensitive: true}
+  - {surface: Railway, reading: レイルウェイ, case_sensitive: true}
+  - {surface: Heroku, reading: ヘロク}
+  - {surface: DigitalOcean, reading: デジタルオーシャン}
+  - {surface: Linode, reading: リノード}
+  - {surface: Hetzner, reading: ヘッツナー}
+  - {surface: Fastly, reading: ファストリー}
+  - {surface: Akamai, reading: アカマイ}
+  - {surface: Tailscale, reading: テイルスケール}
+  - {surface: WireGuard, reading: ワイヤーガード}
+  - {surface: "Let's Encrypt", reading: レッツエンクリプト}
+  - {surface: Cloud Run, reading: クラウドラン}
+  - {surface: Cloud Functions, reading: クラウドファンクションズ}
+  - {surface: Pub/Sub, reading: パブサブ}
+  - {surface: Kinesis, reading: キネシス}
+  - {surface: Fargate, reading: ファーゲート}
+  - {surface: CloudFront, reading: クラウドフロント}
+  - {surface: CloudWatch, reading: クラウドウォッチ}
+  - {surface: CloudFormation, reading: クラウドフォーメーション}
+  - {surface: Route 53, reading: ルートフィフティースリー}
+  - {surface: Bedrock, reading: ベッドロック, case_sensitive: true}
+  - {surface: SageMaker, reading: セージメーカー}
+  - {surface: Vertex AI, reading: バーテックスエーアイ}
+  - {surface: Durable Objects, reading: デュラブルオブジェクト}
+  - {surface: Wrangler, reading: ラングラー}
+  - {surface: KV, reading: ケーブイ, case_sensitive: true}
+  - {surface: S3, reading: エススリー, case_sensitive: true}
+  - {surface: EC2, reading: イーシーツー, case_sensitive: true}
+  - {surface: ECS, reading: イーシーエス, case_sensitive: true}
+  - {surface: EKS, reading: イーケーエス, case_sensitive: true}
+  - {surface: RDS, reading: アールディーエス, case_sensitive: true}
+  - {surface: SQS, reading: エスキューエス, case_sensitive: true}
+  - {surface: SNS, reading: エスエヌエス, case_sensitive: true}
+  - {surface: IAM, reading: アイアム, case_sensitive: true}
+  - {surface: VPC, reading: ブイピーシー, case_sensitive: true}
+  - {surface: GKE, reading: ジーケーイー, case_sensitive: true}
+  - {surface: GCP, reading: ジーシーピー, case_sensitive: true}
+  - {surface: AKS, reading: エーケーエス, case_sensitive: true}
+  - {surface: CDK, reading: シーディーケー, case_sensitive: true}
+  - {surface: IaC, reading: アイエーシー, case_sensitive: true}
+  - {surface: SRE, reading: エスアールイー, case_sensitive: true}
+  - {surface: SLO, reading: エスエルオー, case_sensitive: true}
+  - {surface: SLA, reading: エスエルエー, case_sensitive: true}
+  - {surface: CI/CD, reading: シーアイシーディー}
+  - {surface: DevOps, reading: デブオプス}
+  - {surface: GitOps, reading: ギットオプス}
+  - {surface: MLOps, reading: エムエルオプス}
+  - {surface: FinOps, reading: フィンオプス}
+
+  # Protocols, security and web standards
+  - {surface: CORS, reading: コルス, case_sensitive: true}
+  - {surface: CSRF, reading: シーエスアールエフ, case_sensitive: true}
+  - {surface: XSS, reading: エックスエスエス, case_sensitive: true}
+  - {surface: JWT, reading: ジェイダブリューティー, case_sensitive: true}
+  - {surface: SAML, reading: サムル, case_sensitive: true}
+  - {surface: OIDC, reading: オーアイディーシー, case_sensitive: true}
+  - {surface: OpenID Connect, reading: オープンアイディーコネクト}
+  - {surface: SSO, reading: エスエスオー, case_sensitive: true}
+  - {surface: MFA, reading: エムエフエー, case_sensitive: true}
+  - {surface: "2FA", reading: ツーエフエー}
+  - {surface: TLS, reading: ティーエルエス, case_sensitive: true}
+  - {surface: SSL, reading: エスエスエル, case_sensitive: true}
+  - {surface: mTLS, reading: エムティーエルエス}
+  - {surface: HTTPS, reading: エイチティーティーピーエス, case_sensitive: true}
+  - {surface: HTTP, reading: エイチティーティーピー, case_sensitive: true}
+  - {surface: HTTP/2, reading: エイチティーティーピーツー}
+  - {surface: HTTP/3, reading: エイチティーティーピースリー}
+  - {surface: QUIC, reading: クイック, case_sensitive: true}
+  - {surface: TCP, reading: ティーシーピー, case_sensitive: true}
+  - {surface: UDP, reading: ユーディーピー, case_sensitive: true}
+  - {surface: DNS, reading: ディーエヌエス, case_sensitive: true}
+  - {surface: CDN, reading: シーディーエヌ, case_sensitive: true}
+  - {surface: VPN, reading: ブイピーエヌ, case_sensitive: true}
+  - {surface: NAT, reading: ナット, case_sensitive: true}
+  - {surface: CIDR, reading: サイダー, case_sensitive: true}
+  - {surface: IPv4, reading: アイピーブイフォー}
+  - {surface: IPv6, reading: アイピーブイシックス}
+  - {surface: SSE, reading: エスエスイー, case_sensitive: true}
+  - {surface: RPC, reading: アールピーシー, case_sensitive: true}
+  - {surface: JSON-RPC, reading: ジェイソンアールピーシー}
+  - {surface: OpenAPI, reading: オープンエーピーアイ}
+  - {surface: Swagger, reading: スワッガー}
+  - {surface: Protobuf, reading: プロトバフ}
+  - {surface: Protocol Buffers, reading: プロトコルバッファーズ}
+  - {surface: MessagePack, reading: メッセージパック}
+  - {surface: Avro, reading: アブロ}
+  - {surface: Parquet, reading: パーケイ}
+  - {surface: CSV, reading: シーエスブイ, case_sensitive: true}
+  - {surface: XML, reading: エックスエムエル, case_sensitive: true}
+  - {surface: UTF-8, reading: ユーティーエフエイト}
+  - {surface: Unicode, reading: ユニコード}
+  - {surface: ASCII, reading: アスキー, case_sensitive: true}
+  - {surface: Base64, reading: ベースロクヨン}
+  - {surface: SHA-256, reading: シャーニーゴーロク}
+  - {surface: MD5, reading: エムディーファイブ}
+  - {surface: RSA, reading: アールエスエー, case_sensitive: true}
+  - {surface: AES, reading: エーイーエス, case_sensitive: true}
+  - {surface: bcrypt, reading: ビークリプト}
+  - {surface: ULID, reading: ユーリッド, case_sensitive: true}
+  - {surface: URL, reading: ユーアールエル, case_sensitive: true}
+  - {surface: URI, reading: ユーアールアイ, case_sensitive: true}
+  - {surface: CRUD, reading: クラッド, case_sensitive: true}
+  - {surface: ACID, reading: アシッド, case_sensitive: true}
+  - {surface: CAP定理, reading: キャップ定理}
+  - {surface: OWASP, reading: オワスプ, case_sensitive: true}
+  - {surface: CVE, reading: シーブイイー, case_sensitive: true}
+  - {surface: SBOM, reading: エスボム, case_sensitive: true}
+  - {surface: RBAC, reading: アールバック, case_sensitive: true}
+  - {surface: WAF, reading: ワフ, case_sensitive: true}
+  - {surface: DDoS, reading: ディードス}
+  - {surface: LDAP, reading: エルダップ, case_sensitive: true}
+  - {surface: SMTP, reading: エスエムティーピー, case_sensitive: true}
+  - {surface: IMAP, reading: アイマップ, case_sensitive: true}
+  - {surface: FTP, reading: エフティーピー, case_sensitive: true}
+  - {surface: SFTP, reading: エスエフティーピー, case_sensitive: true}
+  - {surface: MQTT, reading: エムキューティーティー, case_sensitive: true}
+  - {surface: AMQP, reading: エーエムキューピー, case_sensitive: true}
+
+  # AI and LLM
+  - {surface: LLM, reading: エルエルエム, case_sensitive: true}
+  - {surface: LLMs, reading: エルエルエムズ, case_sensitive: true}
+  - {surface: GPT, reading: ジーピーティー, case_sensitive: true}
+  - {surface: RAG, reading: ラグ, case_sensitive: true}
+  - {surface: LoRA, reading: ローラ, case_sensitive: true}
+  - {surface: QLoRA, reading: キューローラ, case_sensitive: true}
+  - {surface: GGUF, reading: ジージーユーエフ, case_sensitive: true}
+  - {surface: vLLM, reading: ブイエルエルエム}
+  - {surface: llama.cpp, reading: ラマシーピーピー}
+  - {surface: Llama, reading: ラマ, case_sensitive: true}
+  - {surface: Ollama, reading: オラマ}
+  - {surface: LM Studio, reading: エルエムスタジオ}
+  - {surface: Mistral, reading: ミストラル}
+  - {surface: Whisper, reading: ウィスパー, case_sensitive: true}
+  - {surface: Stable Diffusion, reading: ステーブルディフュージョン}
+  - {surface: ComfyUI, reading: コンフィーユーアイ}
+  - {surface: Midjourney, reading: ミッドジャーニー}
+  - {surface: DeepSeek, reading: ディープシーク}
+  - {surface: Qwen, reading: クウェン}
+  - {surface: Gemma, reading: ジェマ, case_sensitive: true}
+  - {surface: Grok, reading: グロック, case_sensitive: true}
+  - {surface: Perplexity, reading: パープレキシティ}
+  - {surface: Copilot, reading: コパイロット}
+  - {surface: GitHub Copilot, reading: ギットハブコパイロット}
+  - {surface: Cursor, reading: カーソル, case_sensitive: true}
+  - {surface: Windsurf, reading: ウィンドサーフ}
+  - {surface: Aider, reading: エイダー}
+  - {surface: Cline, reading: クライン, case_sensitive: true}
+  - {surface: Codex, reading: コーデックス}
+  - {surface: Claude Code, reading: クロードコード}
+  - {surface: Opus, reading: オーパス, case_sensitive: true}
+  - {surface: Sonnet, reading: ソネット, case_sensitive: true}
+  - {surface: Haiku, reading: ハイク, case_sensitive: true}
+  - {surface: LlamaIndex, reading: ラマインデックス}
+  - {surface: LangGraph, reading: ランググラフ}
+  - {surface: LangSmith, reading: ラングスミス}
+  - {surface: DSPy, reading: ディーエスパイ}
+  - {surface: AutoGen, reading: オートジェン}
+  - {surface: CrewAI, reading: クルーエーアイ}
+  - {surface: Agent SDK, reading: エージェントエスディーケー}
+  - {surface: SDK, reading: エスディーケー, case_sensitive: true}
+  - {surface: GUI, reading: ジーユーアイ, case_sensitive: true}
+  - {surface: TUI, reading: ティーユーアイ, case_sensitive: true}
+  - {surface: IDE, reading: アイディーイー, case_sensitive: true}
+  - {surface: LSP, reading: エルエスピー, case_sensitive: true}
+  - {surface: AST, reading: エーエスティー, case_sensitive: true}
+  - {surface: REPL, reading: レプル, case_sensitive: true}
+  - {surface: JIT, reading: ジット, case_sensitive: true}
+  - {surface: AOT, reading: エーオーティー, case_sensitive: true}
+  - {surface: WASI, reading: ワジー, case_sensitive: true}
+  - {surface: TTS, reading: ティーティーエス, case_sensitive: true}
+  - {surface: STT, reading: エスティーティー, case_sensitive: true}
+  - {surface: ASR, reading: エーエスアール, case_sensitive: true}
+  - {surface: OCR, reading: オーシーアール, case_sensitive: true}
+  - {surface: NLP, reading: エヌエルピー, case_sensitive: true}
+  - {surface: G2P, reading: ジーツーピー, case_sensitive: true}
+  - {surface: SSML, reading: エスエスエムエル, case_sensitive: true}
+  - {surface: VOICEVOX, reading: ボイスボックス}
+  - {surface: AivisSpeech, reading: アイビススピーチ}
+  - {surface: Style-Bert-VITS2, reading: スタイルバートビッツツー}
+  - {surface: VITS, reading: ビッツ, case_sensitive: true}
+  - {surface: Piper, reading: パイパー, case_sensitive: true}
+  - {surface: Kokoro, reading: ココロ, case_sensitive: true}
+  - {surface: ElevenLabs, reading: イレブンラボ}
+  - {surface: GPU, reading: ジーピーユー, case_sensitive: true}
+  - {surface: CPU, reading: シーピーユー, case_sensitive: true}
+  - {surface: VRAM, reading: ブイラム, case_sensitive: true}
+  - {surface: RAM, reading: ラム, case_sensitive: true}
+  - {surface: SSD, reading: エスエスディー, case_sensitive: true}
+  - {surface: NVMe, reading: エヌブイエムイー}
+  - {surface: TPU, reading: ティーピーユー, case_sensitive: true}
+  - {surface: NPU, reading: エヌピーユー, case_sensitive: true}
+  - {surface: MLX, reading: エムエルエックス, case_sensitive: true}
+  - {surface: TensorRT, reading: テンソルアールティー}
+  - {surface: cuDNN, reading: クーディーエヌエヌ}
+  - {surface: ROCm, reading: ロックエム}
+  - {surface: Transformer, reading: トランスフォーマー, case_sensitive: true}
+  - {surface: attention, reading: アテンション}
+  - {surface: softmax, reading: ソフトマックス}
+  - {surface: ReLU, reading: レルー}
+  - {surface: backprop, reading: バックプロップ}
+  - {surface: SOTA, reading: ソータ, case_sensitive: true}
+  - {surface: MoE, reading: エムオーイー, case_sensitive: true}
+  - {surface: MLP, reading: エムエルピー, case_sensitive: true}
+  - {surface: CNN, reading: シーエヌエヌ, case_sensitive: true}
+  - {surface: RNN, reading: アールエヌエヌ, case_sensitive: true}
+  - {surface: LSTM, reading: エルエスティーエム, case_sensitive: true}
+  - {surface: GAN, reading: ガン, case_sensitive: true}
+  - {surface: VAE, reading: ブイエーイー, case_sensitive: true}
+  - {surface: BERT, reading: バート, case_sensitive: true}
+  - {surface: CLIP, reading: クリップ, case_sensitive: true}
+  - {surface: A2A, reading: エーツーエー, case_sensitive: true}
+  - {surface: function calling, reading: ファンクションコーリング}
+  - {surface: tool use, reading: ツールユース}
+  - {surface: system prompt, reading: システムプロンプト}
+  - {surface: context window, reading: コンテキストウィンドウ}
+  - {surface: hallucination, reading: ハルシネーション}
+  - {surface: few-shot, reading: フューショット}
+  - {surface: zero-shot, reading: ゼロショット}
+  - {surface: chain-of-thought, reading: チェーンオブソート}
+  - {surface: evals, reading: イーバルズ}
+  - {surface: guardrails, reading: ガードレール}
+
+  # Editors and developer tools
+  - {surface: JetBrains, reading: ジェットブレインズ}
+  - {surface: IntelliJ IDEA, reading: インテリジェイアイデア}
+  - {surface: IntelliJ, reading: インテリジェイ}
+  - {surface: PyCharm, reading: パイチャーム}
+  - {surface: WebStorm, reading: ウェブストーム}
+  - {surface: GoLand, reading: ゴーランド}
+  - {surface: RustRover, reading: ラストローバー}
+  - {surface: Sublime Text, reading: サブライムテキスト}
+  - {surface: Zed, reading: ゼッド, case_sensitive: true}
+  - {surface: Helix, reading: ヘリックス, case_sensitive: true}
+  - {surface: Postman, reading: ポストマン}
+  - {surface: Insomnia, reading: インソムニア, case_sensitive: true}
+  - {surface: DBeaver, reading: ディービーバー}
+  - {surface: TablePlus, reading: テーブルプラス}
+  - {surface: Wireshark, reading: ワイヤーシャーク}
+  - {surface: Obsidian, reading: オブシディアン}
+  - {surface: Raycast, reading: レイキャスト}
+  - {surface: Devcontainer, reading: デブコンテナ}
+  - {surface: Dev Container, reading: デブコンテナ}
+  - {surface: Codespaces, reading: コードスペーシズ}
+  - {surface: Gitpod, reading: ギットポッド}
+  - {surface: StackBlitz, reading: スタックブリッツ}
+  - {surface: CodeSandbox, reading: コードサンドボックス}
+  - {surface: Stack Overflow, reading: スタックオーバーフロー}
+  - {surface: Hacker News, reading: ハッカーニュース}
+  - {surface: Qiita, reading: キータ}
+  - {surface: Zenn, reading: ゼン, case_sensitive: true}
+  - {surface: npmjs, reading: エヌピーエムジェイエス}
+  - {surface: GitHub Pages, reading: ギットハブページズ}
+  - {surface: GitHub CLI, reading: ギットハブシーエルアイ}
+  - {surface: gh, reading: ジーエイチ, case_sensitive: true}
+  - {surface: PR, reading: ピーアール, case_sensitive: true}
+  - {surface: LGTM, reading: エルジーティーエム, case_sensitive: true}
+  - {surface: WIP, reading: ダブリューアイピー, case_sensitive: true}
+  - {surface: FIXME, reading: フィックスミー, case_sensitive: true}
+  - {surface: OSS, reading: オーエスエス, case_sensitive: true}
+  - {surface: MIT, reading: エムアイティー, case_sensitive: true}
+  - {surface: GPL, reading: ジーピーエル, case_sensitive: true}
+  - {surface: Apache License, reading: アパッチライセンス}
+  - {surface: SemVer, reading: セムバー}

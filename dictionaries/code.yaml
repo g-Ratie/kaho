@@ -1,0 +1,92 @@
+# JURI code vocabulary.
+# Abbreviations and words that appear inside identifiers (getUserById,
+# MAX_RETRY_COUNT) once JURI splits them. Written for JURI from scratch.
+name: code
+layer: domain
+version: 0.1.0
+license: MIT
+entries:
+  # Abbreviations common in identifiers
+  - {surface: "id", reading: アイディー}
+  - {surface: "ids", reading: アイディーズ}
+  - {surface: "init", reading: イニット}
+  - {surface: "impl", reading: インプル}
+  - {surface: "src", reading: ソース}
+  - {surface: "dst", reading: デスト}
+  - {surface: "lib", reading: リブ}
+  - {surface: "libs", reading: リブズ}
+  - {surface: "util", reading: ユーティル}
+  - {surface: "utils", reading: ユーティルズ}
+  - {surface: "args", reading: アーグズ}
+  - {surface: "kwargs", reading: キーワードアーグズ}
+  - {surface: "argv", reading: アーグブイ}
+  - {surface: "argc", reading: アーグシー}
+  - {surface: "str", reading: ストリング}
+  - {surface: "int", reading: イント}
+  - {surface: "bool", reading: ブール}
+  - {surface: "len", reading: レングス}
+  - {surface: "fn", reading: ファンクション}
+  - {surface: "func", reading: ファンク}
+  - {surface: "ctx", reading: コンテキスト}
+  - {surface: "req", reading: リクエスト}
+  - {surface: "res", reading: レスポンス}
+  - {surface: "resp", reading: レスポンス}
+  - {surface: "msg", reading: メッセージ}
+  - {surface: "err", reading: エラー}
+  - {surface: "tmp", reading: テンプ}
+  - {surface: "temp", reading: テンプ}
+  - {surface: "dir", reading: ディレクトリ}
+  - {surface: "dirs", reading: ディレクトリーズ}
+  - {surface: "env", reading: エンブ}
+  - {surface: "envs", reading: エンブズ}
+  - {surface: "cfg", reading: コンフィグ}
+  - {surface: "conf", reading: コンフ}
+  - {surface: "config", reading: コンフィグ}
+  - {surface: "param", reading: パラム}
+  - {surface: "params", reading: パラムズ}
+  - {surface: "prev", reading: プレブ}
+  - {surface: "idx", reading: インデックス}
+  - {surface: "num", reading: ナンバー}
+  - {surface: "max", reading: マックス}
+  - {surface: "min", reading: ミン}
+  - {surface: "avg", reading: アベレージ}
+  - {surface: "cnt", reading: カウント}
+  - {surface: "buf", reading: バッファー}
+  - {surface: "ptr", reading: ポインター}
+  - {surface: "ref", reading: リフ}
+  - {surface: "refs", reading: リフズ}
+  - {surface: "repo", reading: リポジトリ}
+  - {surface: "repos", reading: リポジトリーズ}
+  - {surface: "stdin", reading: エスティーディーイン}
+  - {surface: "stdout", reading: エスティーディーアウト}
+  - {surface: "stderr", reading: エスティーディーエラー}
+  - {surface: "async", reading: エイシンク}
+  - {surface: "await", reading: アウェイト}
+  - {surface: "enum", reading: イーナム}
+  - {surface: "const", reading: コンスト}
+  - {surface: "var", reading: バー}
+  - {surface: "def", reading: デフ}
+  - {surface: "elif", reading: エルイフ}
+  - {surface: "dict", reading: ディクト}
+  - {surface: "dev", reading: デブ}
+  - {surface: "prod", reading: プロッド}
+  - {surface: "auth", reading: オース}
+  - {surface: "db", reading: ディービー}
+  - {surface: "uuid", reading: ユーユーアイディー}
+  - {surface: "regex", reading: レジェックス}
+  - {surface: "cli", reading: シーエルアイ}
+  - {surface: "pkg", reading: パッケージ}
+  - {surface: "deps", reading: ディップス}
+  - {surface: "attr", reading: アトリビュート}
+  - {surface: "attrs", reading: アトリビューツ}
+  - {surface: "dunder", reading: ダンダー}
+  # Words a generic guesser tends to misread
+  - {surface: "local", reading: ローカル}
+  - {surface: "retry", reading: リトライ}
+  - {surface: "null", reading: ヌル}
+  - {surface: "nil", reading: ニル}
+  - {surface: "none", reading: ナン}
+  - {surface: "true", reading: トゥルー}
+  - {surface: "false", reading: フォールス}
+  - {surface: "undefined", reading: アンディファインド}
+  - {surface: "pyproject", reading: パイプロジェクト}
