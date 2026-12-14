@@ -3,7 +3,7 @@
 # override any of them in a user dictionary.
 name: technology
 layer: domain
-version: 0.2.0
+version: 0.3.0
 license: MIT
 entries:
   # Platforms and services
@@ -50,6 +50,43 @@ entries:
   - {surface: Gemini, reading: ジェミニ}
   - {surface: NVIDIA, reading: エヌビディア}
   - {surface: CUDA, reading: クーダ}
+  - {surface: Airbnb, reading: エアビーアンドビー, case_sensitive: true, source: piper-plus}
+  - {surface: Airtable, reading: エアテーブル, case_sensitive: true, source: piper-plus}
+  - {surface: Amazon, reading: アマゾン, case_sensitive: true, source: piper-plus}
+  - {surface: Apple, reading: アップル, case_sensitive: true, source: piper-plus}
+  - {surface: Canva, reading: キャンバ, case_sensitive: true, source: piper-plus}
+  - {surface: Ethereum, reading: イーサリアム, case_sensitive: true, source: piper-plus}
+  - {surface: Facebook, reading: フェイスブック, case_sensitive: true, source: piper-plus}
+  - {surface: Fortnite, reading: フォートナイト, case_sensitive: true, source: piper-plus}
+  - {surface: Framer, reading: フレーマー, case_sensitive: true, source: piper-plus}
+  - {surface: Linear, reading: リニア, case_sensitive: true, source: piper-plus}
+  - {surface: Looker, reading: ルッカー, case_sensitive: true, source: piper-plus}
+  - {surface: Meta, reading: メタ, case_sensitive: true, source: piper-plus}
+  - {surface: Metabase, reading: メタベース, case_sensitive: true, source: piper-plus}
+  - {surface: Metamask, reading: メタマスク, case_sensitive: true, source: piper-plus}
+  - {surface: Microsoft, reading: マイクロソフト, case_sensitive: true, source: piper-plus}
+  - {surface: Minecraft, reading: マインクラフト, case_sensitive: true, source: piper-plus}
+  - {surface: Miro, reading: ミロ, case_sensitive: true, source: piper-plus}
+  - {surface: Netflix, reading: ネットフリックス, case_sensitive: true, source: piper-plus}
+  - {surface: Oracle, reading: オラクル, case_sensitive: true, source: piper-plus}
+  - {surface: Pinterest, reading: ピンタレスト, case_sensitive: true, source: piper-plus}
+  - {surface: Replicate, reading: レプリケイト, case_sensitive: true, source: piper-plus}
+  - {surface: Replit, reading: レプリット, case_sensitive: true, source: piper-plus}
+  - {surface: Roblox, reading: ロブロックス, case_sensitive: true, source: piper-plus}
+  - {surface: Shopify, reading: ショッピファイ, case_sensitive: true, source: piper-plus}
+  - {surface: Squarespace, reading: スクエアスペース, case_sensitive: true, source: piper-plus}
+  - {surface: Steam, reading: スチーム, case_sensitive: true, source: piper-plus}
+  - {surface: Stripe, reading: ストライプ, case_sensitive: true, source: piper-plus}
+  - {surface: Tableau, reading: タブロー, case_sensitive: true, source: piper-plus}
+  - {surface: Teams, reading: チームズ, case_sensitive: true, source: piper-plus}
+  - {surface: Tesla, reading: テスラ, case_sensitive: true, source: piper-plus}
+  - {surface: Twitch, reading: トゥイッチ, case_sensitive: true, source: piper-plus}
+  - {surface: Twitter, reading: ツイッター, case_sensitive: true, source: piper-plus}
+  - {surface: Valorant, reading: ヴァロラント, case_sensitive: true, source: piper-plus}
+  - {surface: Webflow, reading: ウェブフロー, case_sensitive: true, source: piper-plus}
+  - {surface: Wix, reading: ウィックス, case_sensitive: true, source: piper-plus}
+  - {surface: Zapier, reading: ザピアー, case_sensitive: true, source: piper-plus}
+  - {surface: Zoom, reading: ズーム, case_sensitive: true, source: piper-plus}
 
   # Languages and runtimes
   - {surface: TypeScript, reading: タイプスクリプト}
@@ -70,6 +107,7 @@ entries:
   - {surface: Bun, reading: バン, case_sensitive: true}
   - {surface: WebAssembly, reading: ウェブアセンブリ}
   - {surface: Wasm, reading: ワズム}
+  - {surface: Crystal, reading: クリスタル, case_sensitive: true, source: piper-plus}
 
   # Frameworks and libraries
   - {surface: React, reading: リアクト}
@@ -92,6 +130,20 @@ entries:
   - {surface: PyTorch, reading: パイトーチ}
   - {surface: TensorFlow, reading: テンソルフロー}
   - {surface: LangChain, reading: ラングチェーン}
+  - {surface: Capacitor, reading: キャパシター, case_sensitive: true, source: piper-plus}
+  - {surface: DirectX, reading: ダイレクトエックス, case_sensitive: true, source: piper-plus}
+  - {surface: Ionic, reading: アイオニック, case_sensitive: true, source: piper-plus}
+  - {surface: Jasmine, reading: ジャスミン, case_sensitive: true, source: piper-plus}
+  - {surface: MAUI, reading: マウイ, case_sensitive: true, source: piper-plus}
+  - {surface: Metal, reading: メタル, case_sensitive: true, source: piper-plus}
+  - {surface: Phoenix, reading: フェニックス, case_sensitive: true, source: piper-plus}
+  - {surface: Sequelize, reading: シークライズ, case_sensitive: true, source: piper-plus}
+  - {surface: Spring, reading: スプリング, case_sensitive: true, source: piper-plus}
+  - {surface: TailwindCSS, reading: テイルウィンドシーエスエス, case_sensitive: true, source: piper-plus}
+  - {surface: TestCafe, reading: テストカフェ, case_sensitive: true, source: piper-plus}
+  - {surface: Unreal, reading: アンリアル, case_sensitive: true, source: piper-plus}
+  - {surface: Vulkan, reading: ヴァルカン, case_sensitive: true, source: piper-plus}
+  - {surface: Xamarin, reading: ザマリン, case_sensitive: true, source: piper-plus}
 
   # Data and formats
   - {surface: PostgreSQL, reading: ポストグレスキューエル, aliases: [Postgres]}
@@ -134,6 +186,7 @@ entries:
   - {surface: pip, reading: ピップ}
   - {surface: uv, reading: ユーブイ, case_sensitive: true}
   - {surface: localhost, reading: ローカルホスト}
+  - {surface: CentOS, reading: セントオーエス, case_sensitive: true, source: piper-plus}
 
   # Common English words in developer Japanese
   - {surface: Server, reading: サーバー}
@@ -148,6 +201,81 @@ entries:
   - {surface: debug, reading: デバッグ}
   - {surface: README, reading: リードミー}
   - {surface: TODO, reading: トゥードゥー, case_sensitive: true}
+  - {surface: Active, reading: アクティブ, case_sensitive: true, source: piper-plus}
+  - {surface: Admin, reading: アドミン, case_sensitive: true, source: piper-plus}
+  - {surface: Administrator, reading: アドミニストレーター, case_sensitive: true, source: piper-plus}
+  - {surface: Alert, reading: アラート, case_sensitive: true, source: piper-plus}
+  - {surface: Browser, reading: ブラウザー, case_sensitive: true, source: piper-plus}
+  - {surface: Bubble, reading: バブル, case_sensitive: true, source: piper-plus}
+  - {surface: Bug, reading: バグ, case_sensitive: true, source: piper-plus}
+  - {surface: CMS, reading: シーエムエス, case_sensitive: true, source: piper-plus}
+  - {surface: Command, reading: コマンド, case_sensitive: true, source: piper-plus}
+  - {surface: Compile, reading: コンパイル, case_sensitive: true, source: piper-plus}
+  - {surface: Complete, reading: コンプリート, case_sensitive: true, source: piper-plus}
+  - {surface: Copy, reading: コピー, case_sensitive: true, source: piper-plus}
+  - {surface: Cut, reading: カット, case_sensitive: true, source: piper-plus}
+  - {surface: DAO, reading: ダオ, case_sensitive: true, source: piper-plus}
+  - {surface: DeFi, reading: ディーファイ, case_sensitive: true, source: piper-plus}
+  - {surface: Delete, reading: デリート, case_sensitive: true, source: piper-plus}
+  - {surface: Designer, reading: デザイナー, case_sensitive: true, source: piper-plus}
+  - {surface: Developer, reading: デベロッパー, case_sensitive: true, source: piper-plus}
+  - {surface: Directory, reading: ディレクトリー, case_sensitive: true, source: piper-plus}
+  - {surface: Disable, reading: ディセーブル, case_sensitive: true, source: piper-plus}
+  - {surface: Download, reading: ダウンロード, case_sensitive: true, source: piper-plus}
+  - {surface: DX, reading: ディーエックス, case_sensitive: true, source: piper-plus}
+  - {surface: Enable, reading: イネーブル, case_sensitive: true, source: piper-plus}
+  - {surface: Engineer, reading: エンジニア, case_sensitive: true, source: piper-plus}
+  - {surface: Error, reading: エラー, case_sensitive: true, source: piper-plus}
+  - {surface: Execute, reading: エグゼキュート, case_sensitive: true, source: piper-plus}
+  - {surface: Export, reading: エクスポート, case_sensitive: true, source: piper-plus}
+  - {surface: Failure, reading: フェイルアー, case_sensitive: true, source: piper-plus}
+  - {surface: File, reading: ファイル, case_sensitive: true, source: piper-plus}
+  - {surface: Folder, reading: フォルダー, case_sensitive: true, source: piper-plus}
+  - {surface: Hub, reading: ハブ, case_sensitive: true, source: piper-plus}
+  - {surface: Import, reading: インポート, case_sensitive: true, source: piper-plus}
+  - {surface: Inactive, reading: インアクティブ, case_sensitive: true, source: piper-plus}
+  - {surface: Incomplete, reading: インコンプリート, case_sensitive: true, source: piper-plus}
+  - {surface: IPFS, reading: アイピーエフエス, case_sensitive: true, source: piper-plus}
+  - {surface: Key, reading: キー, case_sensitive: true, source: piper-plus}
+  - {surface: KPI, reading: ケーピーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: Load, reading: ロード, case_sensitive: true, source: piper-plus}
+  - {surface: Log, reading: ログ, case_sensitive: true, source: piper-plus}
+  - {surface: Manager, reading: マネージャー, case_sensitive: true, source: piper-plus}
+  - {surface: Modal, reading: モーダル, case_sensitive: true, source: piper-plus}
+  - {surface: MVP, reading: エムブイピー, case_sensitive: true, source: piper-plus}
+  - {surface: NFT, reading: エヌエフティー, case_sensitive: true, source: piper-plus}
+  - {surface: Offline, reading: オフライン, case_sensitive: true, source: piper-plus}
+  - {surface: OKR, reading: オーケーアール, case_sensitive: true, source: piper-plus}
+  - {surface: Online, reading: オンライン, case_sensitive: true, source: piper-plus}
+  - {surface: Paste, reading: ペースト, case_sensitive: true, source: piper-plus}
+  - {surface: Path, reading: パス, case_sensitive: true, source: piper-plus}
+  - {surface: Pending, reading: ペンディング, case_sensitive: true, source: piper-plus}
+  - {surface: POC, reading: ピーオーシー, case_sensitive: true, source: piper-plus}
+  - {surface: Private, reading: プライベート, case_sensitive: true, source: piper-plus}
+  - {surface: Processing, reading: プロセッシング, case_sensitive: true, source: piper-plus}
+  - {surface: Programmer, reading: プログラマー, case_sensitive: true, source: piper-plus}
+  - {surface: Public, reading: パブリック, case_sensitive: true, source: piper-plus}
+  - {surface: Remove, reading: リムーブ, case_sensitive: true, source: piper-plus}
+  - {surface: Root, reading: ルート, case_sensitive: true, source: piper-plus}
+  - {surface: Run, reading: ラン, case_sensitive: true, source: piper-plus}
+  - {surface: Save, reading: セーブ, case_sensitive: true, source: piper-plus}
+  - {surface: SEO, reading: エスイーオー, case_sensitive: true, source: piper-plus}
+  - {surface: Session, reading: セッション, case_sensitive: true, source: piper-plus}
+  - {surface: Start, reading: スタート, case_sensitive: true, source: piper-plus}
+  - {surface: Stop, reading: ストップ, case_sensitive: true, source: piper-plus}
+  - {surface: Success, reading: サクセス, case_sensitive: true, source: piper-plus}
+  - {surface: Switch, reading: スイッチ, case_sensitive: true, source: piper-plus}
+  - {surface: Test, reading: テスト, case_sensitive: true, source: piper-plus}
+  - {surface: UI, reading: ユーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: Uninstall, reading: アンインストール, case_sensitive: true, source: piper-plus}
+  - {surface: Update, reading: アップデート, case_sensitive: true, source: piper-plus}
+  - {surface: Upgrade, reading: アップグレード, case_sensitive: true, source: piper-plus}
+  - {surface: Upload, reading: アップロード, case_sensitive: true, source: piper-plus}
+  - {surface: User, reading: ユーザー, case_sensitive: true, source: piper-plus}
+  - {surface: UX, reading: ユーエックス, case_sensitive: true, source: piper-plus}
+  - {surface: Warning, reading: ワーニング, case_sensitive: true, source: piper-plus}
+  - {surface: Web3, reading: ウェブスリー, case_sensitive: true, source: piper-plus}
+
   # Programming concepts in developer Japanese
   - {surface: callback, reading: コールバック}
   - {surface: closure, reading: クロージャ}
@@ -293,6 +421,19 @@ entries:
   - {surface: gradient, reading: グラディエント}
   - {surface: tensor, reading: テンソル}
   - {surface: GC, reading: ジーシー, case_sensitive: true}
+  - {surface: Adapter, reading: アダプター, case_sensitive: true, source: piper-plus}
+  - {surface: Encapsulation, reading: カプセル化, case_sensitive: true, source: piper-plus}
+  - {surface: Facade, reading: ファサード, case_sensitive: true, source: piper-plus}
+  - {surface: Factory, reading: ファクトリー, case_sensitive: true, source: piper-plus}
+  - {surface: GUID, reading: グイッド, case_sensitive: true, source: piper-plus}
+  - {surface: Inheritance, reading: インヘリタンス, case_sensitive: true, source: piper-plus}
+  - {surface: Observer, reading: オブザーバー, case_sensitive: true, source: piper-plus}
+  - {surface: ODM, reading: オーディーエム, case_sensitive: true, source: piper-plus}
+  - {surface: Polymorphism, reading: ポリモーフィズム, case_sensitive: true, source: piper-plus}
+  - {surface: Promise, reading: プロミス, case_sensitive: true, source: piper-plus}
+  - {surface: Shader, reading: シェーダー, case_sensitive: true, source: piper-plus}
+  - {surface: Singleton, reading: シングルトン, case_sensitive: true, source: piper-plus}
+  - {surface: Vector, reading: ベクター, case_sensitive: true, source: piper-plus}
 
   # Shell and command line tools
   - {surface: sudo, reading: スードゥー}
@@ -654,7 +795,7 @@ entries:
   - {surface: Redshift, reading: レッドシフト}
   - {surface: Databricks, reading: データブリックス}
   - {surface: Airflow, reading: エアフロー}
-  - {surface: dbt, reading: ディービーティー, case_sensitive: true}
+  - {surface: dbt, reading: ディービーティー, source: piper-plus}
   - {surface: Spark, reading: スパーク, case_sensitive: true}
   - {surface: Hadoop, reading: ハドゥープ}
   - {surface: Memcached, reading: メムキャッシュディー}
@@ -750,6 +891,18 @@ entries:
   - {surface: GitOps, reading: ギットオプス}
   - {surface: MLOps, reading: エムエルオプス}
   - {surface: FinOps, reading: フィンオプス}
+  - {surface: BaaS, reading: バース, case_sensitive: true, source: piper-plus}
+  - {surface: Backup, reading: バックアップ, case_sensitive: true, source: piper-plus}
+  - {surface: CD, reading: シーディー, case_sensitive: true, source: piper-plus}
+  - {surface: CI, reading: シーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: FaaS, reading: ファース, case_sensitive: true, source: piper-plus}
+  - {surface: GitLab CI, reading: ギットラボシーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: IaaS, reading: イアース, case_sensitive: true, source: piper-plus}
+  - {surface: IoT, reading: アイオーティー, case_sensitive: true, source: piper-plus}
+  - {surface: Reboot, reading: リブート, case_sensitive: true, source: piper-plus}
+  - {surface: Recovery, reading: リカバリー, case_sensitive: true, source: piper-plus}
+  - {surface: Restart, reading: リスタート, case_sensitive: true, source: piper-plus}
+  - {surface: SLI, reading: エスエルアイ, case_sensitive: true, source: piper-plus}
 
   # Protocols, security and web standards
   - {surface: CORS, reading: コルス, case_sensitive: true}
@@ -819,6 +972,31 @@ entries:
   - {surface: SFTP, reading: エスエフティーピー, case_sensitive: true}
   - {surface: MQTT, reading: エムキューティーティー, case_sensitive: true}
   - {surface: AMQP, reading: エーエムキューピー, case_sensitive: true}
+  - {surface: Authentication, reading: オーセンティケーション, case_sensitive: true, source: piper-plus}
+  - {surface: Authorization, reading: オーソライゼーション, case_sensitive: true, source: piper-plus}
+  - {surface: Bandwidth, reading: バンドウィズ, case_sensitive: true, source: piper-plus}
+  - {surface: Bluetooth, reading: ブルートゥース, case_sensitive: true, source: piper-plus}
+  - {surface: Certificate, reading: サーティフィケート, case_sensitive: true, source: piper-plus}
+  - {surface: Cookie, reading: クッキー, case_sensitive: true, source: piper-plus}
+  - {surface: Decryption, reading: ディクリプション, case_sensitive: true, source: piper-plus}
+  - {surface: Encryption, reading: エンクリプション, case_sensitive: true, source: piper-plus}
+  - {surface: Firewall, reading: ファイアウォール, case_sensitive: true, source: piper-plus}
+  - {surface: Internet, reading: インターネット, case_sensitive: true, source: piper-plus}
+  - {surface: Intranet, reading: イントラネット, case_sensitive: true, source: piper-plus}
+  - {surface: Malware, reading: マルウェア, case_sensitive: true, source: piper-plus}
+  - {surface: Network, reading: ネットワーク, case_sensitive: true, source: piper-plus}
+  - {surface: Packet, reading: パケット, case_sensitive: true, source: piper-plus}
+  - {surface: Password, reading: パスワード, case_sensitive: true, source: piper-plus}
+  - {surface: Port, reading: ポート, case_sensitive: true, source: piper-plus}
+  - {surface: Protocol, reading: プロトコル, case_sensitive: true, source: piper-plus}
+  - {surface: Proxy, reading: プロキシー, case_sensitive: true, source: piper-plus}
+  - {surface: Security, reading: セキュリティー, case_sensitive: true, source: piper-plus}
+  - {surface: SIEM, reading: シーム, case_sensitive: true, source: piper-plus}
+  - {surface: SOC, reading: ソック, case_sensitive: true, source: piper-plus}
+  - {surface: SQLi, reading: エスキューエルアイ, case_sensitive: true, source: piper-plus}
+  - {surface: Virus, reading: ウイルス, case_sensitive: true, source: piper-plus}
+  - {surface: WiFi, reading: ワイファイ, case_sensitive: true, source: piper-plus}
+  - {surface: Zero Trust, reading: ゼロトラスト, case_sensitive: true, source: piper-plus}
 
   # AI and LLM
   - {surface: LLM, reading: エルエルエム, case_sensitive: true}
@@ -923,6 +1101,52 @@ entries:
   - {surface: chain-of-thought, reading: チェーンオブソート}
   - {surface: evals, reading: イーバルズ}
   - {surface: guardrails, reading: ガードレール}
+  - {surface: Agentic, reading: エージェンティック, case_sensitive: true, source: piper-plus}
+  - {surface: AI, reading: エーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: BLIP, reading: ブリップ, case_sensitive: true, source: piper-plus}
+  - {surface: Bloom, reading: ブルーム, case_sensitive: true, source: piper-plus}
+  - {surface: CodeLlama, reading: コードラマ, case_sensitive: true, source: piper-plus}
+  - {surface: Codestral, reading: コードストラル, case_sensitive: true, source: piper-plus}
+  - {surface: Cohere, reading: コヒア, case_sensitive: true, source: piper-plus}
+  - {surface: DALL-E, reading: ダリー, case_sensitive: true, source: piper-plus}
+  - {surface: DeepL, reading: ディープエル, case_sensitive: true, source: piper-plus}
+  - {surface: DeepMind, reading: ディープマインド, case_sensitive: true, source: piper-plus}
+  - {surface: DINO, reading: ダイノ, case_sensitive: true, source: piper-plus}
+  - {surface: DL, reading: ディーエル, case_sensitive: true, source: piper-plus}
+  - {surface: DPO, reading: ディーピーオー, case_sensitive: true, source: piper-plus}
+  - {surface: Falcon, reading: ファルコン, case_sensitive: true, source: piper-plus}
+  - {surface: Firefly, reading: ファイアフライ, case_sensitive: true, source: piper-plus}
+  - {surface: Florence, reading: フローレンス, case_sensitive: true, source: piper-plus}
+  - {surface: Imagen, reading: イマジェン, case_sensitive: true, source: piper-plus}
+  - {surface: In-context Learning, reading: インコンテキストラーニング, case_sensitive: true, source: piper-plus}
+  - {surface: Kling, reading: クリング, case_sensitive: true, source: piper-plus}
+  - {surface: Kubeflow, reading: クーブフロー, case_sensitive: true, source: piper-plus}
+  - {surface: LLaVA, reading: ラヴァ, case_sensitive: true, source: piper-plus}
+  - {surface: LocalAI, reading: ローカルエーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: Mixtral, reading: ミクストラル, case_sensitive: true, source: piper-plus}
+  - {surface: ML, reading: エムエル, case_sensitive: true, source: piper-plus}
+  - {surface: MLflow, reading: エムエルフロー, case_sensitive: true, source: piper-plus}
+  - {surface: MPT, reading: エムピーティー, case_sensitive: true, source: piper-plus}
+  - {surface: OPT, reading: オプト, case_sensitive: true, source: piper-plus}
+  - {surface: Phi, reading: ファイ, case_sensitive: true, source: piper-plus}
+  - {surface: Pika, reading: ピカ, case_sensitive: true, source: piper-plus}
+  - {surface: Retrieval, reading: リトリーバル, case_sensitive: true, source: piper-plus}
+  - {surface: RLHF, reading: アールエルエイチエフ, case_sensitive: true, source: piper-plus}
+  - {surface: Runway, reading: ランウェイ, case_sensitive: true, source: piper-plus}
+  - {surface: SAM, reading: サム, case_sensitive: true, source: piper-plus}
+  - {surface: Segment Anything, reading: セグメントエニシング, case_sensitive: true, source: piper-plus}
+  - {surface: Sora, reading: ソラ, case_sensitive: true, source: piper-plus}
+  - {surface: StarCoder, reading: スターコーダー, case_sensitive: true, source: piper-plus}
+  - {surface: Temperature, reading: テンペラチャー, case_sensitive: true, source: piper-plus}
+  - {surface: Top-p, reading: トップピー, case_sensitive: true, source: piper-plus}
+  - {surface: Vicuna, reading: ビクーニャ, case_sensitive: true, source: piper-plus}
+  - {surface: ViT, reading: ヴィット, case_sensitive: true, source: piper-plus}
+  - {surface: wandb, reading: ワンドビー, source: piper-plus}
+  - {surface: Weights & Biases, reading: ウェイツアンドバイアシズ, case_sensitive: true, source: piper-plus}
+  - {surface: WizardLM, reading: ウィザードエルエム, case_sensitive: true, source: piper-plus}
+  - {surface: xAI, reading: エックスエーアイ, case_sensitive: true, source: piper-plus}
+  - {surface: Yi, reading: イー, case_sensitive: true, source: piper-plus}
+  - {surface: Zephyr, reading: ゼファー, case_sensitive: true, source: piper-plus}
 
   # Editors and developer tools
   - {surface: JetBrains, reading: ジェットブレインズ}

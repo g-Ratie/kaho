@@ -8,7 +8,8 @@
 
 - [technology.yaml](dictionaries/technology.yaml) には技術用語、製品名、サービス名を追加します。
 - [code.yaml](dictionaries/code.yaml) には、変数名や関数名を分割したときに現れる略語や単語を追加します。
-- [piper-plus.yaml](dictionaries/piper-plus.yaml) は外部辞書から取り込んだデータです。独自の補正は用途に応じて上の2つに追加し、PRに元の読みも書いてください。
+
+外部辞書からの追加も用途に応じて上記のファイルに登録し、項目の `source` に [出典一覧](THIRD_PARTY_NOTICES.md) と対応する名前を指定してください。同じ表記がすでにある場合は重複登録せず、必要な修正と根拠をPRに書いてください。
 
 ## 1語を編集する
 
